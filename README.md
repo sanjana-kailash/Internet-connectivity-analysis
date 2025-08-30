@@ -36,7 +36,7 @@ Goal: Explore how socioeconomic and geographic factors influence internet access
 ---
 
 ##  Visualizations
-- Boxplot by region — clear regional gaps in connectivity.  
+- Boxplot by region - clear regional gaps in connectivity.  
   ![Boxplot by region](plots/boxplot_region.png)
 
 
