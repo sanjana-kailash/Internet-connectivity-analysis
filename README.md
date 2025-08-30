@@ -8,6 +8,8 @@ The dataset contained 90 entries across multiple features such as region, income
 Goal: Explore how socioeconomic and geographic factors influence internet access among children.  
 
 ---
+## Dataset
+Source not included (due to restrictions). If needed, please contact me for details.
 
 ##  Data Preparation
 - Removed duplicate rows (3 duplicates dropped).  
